@@ -24,7 +24,8 @@
     "lint:js:fix": "eslint . --fix",
     "lint:types": "ember-tsc",
     "start": "vite",
-    "test": "vite build --mode development && ember test --path dist"
+    "test": "vite build --mode development && ember test --path dist",
+    "test:ff": "vite build --mode development && ember test --path dist --launch='Headless Firefox'"
   },
   "exports": {
     "./tests/*": "./tests/*",

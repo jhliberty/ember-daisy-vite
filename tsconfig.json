@@ -1,22 +1,12 @@
 {
   "extends": "@ember/app-tsconfig",
-  "include": [
-    "app",
-    "tests",
-    "types"
-  ],
+  "include": ["app", "tests", "types"],
   "compilerOptions": {
     "allowJs": true,
     "paths": {
-      "sixeight/tests/*": [
-        "./tests/*"
-      ],
-      "sixeight/*": [
-        "./app/*"
-      ],
-      "*": [
-        "./types/*"
-      ]
+      "sixeight/tests/*": ["./tests/*"],
+      "sixeight/*": ["./app/*"],
+      "*": ["./types/*"]
     },
     "types": [
       "ember-source/types",

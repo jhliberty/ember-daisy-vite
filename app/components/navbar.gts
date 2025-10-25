@@ -13,15 +13,6 @@ import ThemeSwitcher from './theme-switcher';
         <li>
           <LinkTo @route="index">Home</LinkTo>
         </li>
-        <li>
-          <details>
-            <summary>Menu</summary>
-            <ul class="bg-base-100 rounded-t-none p-2 z-10">
-              <li><a>Link 1</a></li>
-              <li><a>Link 2</a></li>
-            </ul>
-          </details>
-        </li>
       </ul>
       <ThemeSwitcher />
     </div>
